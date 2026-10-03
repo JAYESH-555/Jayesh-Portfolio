@@ -122,7 +122,7 @@ import {
   
   const experiences = [
     {
-      title: "Associate Software Engineer",
+      title: "Software Engineer",
       company_name: "Tech Mahindra",
       icon: tech_m,
       iconBg: "#383E56",
@@ -130,8 +130,8 @@ import {
       points: [
         `Completed 12 weeks of training covering Agile, Scrum, Java, SQL, Cloud Computing, and Software Testing.`,
          `Built 4+ mini projects and gained practical experience in front-end development using JavaScript and React.`,
-         `Earned Microsoft Certified: Azure Fundamentals (AZ-900) credential, validating cloud computing knowledge.`,
-         `Led SAP Basis implementation tasks across multiple systems, including upgrades, configuration, and landscape management`,
+        `Executed SAP system upgrades using Maintenance Planner and SUM, including upgrade planning, Stack XML generation, SUM execution, monitoring, troubleshooting, and post-upgrade validation.`,
+        `Performed SAP Basis administration across multiple systems, covering system monitoring, STMS transport management, background jobs, RFC configuration, user administration, system health checks, and start/stop activities.`,
       ],
     },
     {
