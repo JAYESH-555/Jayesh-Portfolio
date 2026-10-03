@@ -118,6 +118,7 @@ import {
       name: "MySQL ",
       icon: mysql,
     },
+    
   ];
   
   const experiences = [
