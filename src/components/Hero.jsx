@@ -38,7 +38,7 @@ const ROLES = [
   "React Engineer.",
   "Node.js Developer.",
   "C++ Programmer.",
-  "Problem Solver.",
+  "SAP Technical Consultant.",
 ];
 
 const Hero = () => {
