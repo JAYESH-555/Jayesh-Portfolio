@@ -29,6 +29,8 @@ import typescript from "./tech/typescript.png";
 import cpp from "./tech/cpp.png";
 import threejs from "./tech/threejs.png";
 import mysql from "./tech/mysql.png";
+import sap from "./tech/sap.jpeg";
+
 
 import meta from "./company/meta.png";
 import kpit from "./company/kpit.jpeg";
@@ -82,6 +84,7 @@ export {
   typescript,
   threejs,
   mysql,
+  sap,
   meta,
   kpit,
   tech_m,
